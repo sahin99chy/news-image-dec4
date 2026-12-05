@@ -1,4 +1,4 @@
-# 4 December 2026 in One Frame: 54 Stories, 14 Regions
+# 4 December 2026 in One Frame III: 54 Stories, 14 Regions
 
 [![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 [![rank](https://make.fun/badge/news-image-20261204/sahin99chy/news-image-dec4/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
@@ -13,11 +13,14 @@ strongest El Niño on record, Harry's denied police protection, India's
 quota bills passing 177-65, and Nvidia's Huang grilled in the Senate —
 plus a day timeline and 47 short briefs, 54 stories across 14 regions in
 all. Every fact is as reported on 4 December 2026 (Reuters, Associated
-Press, AFP, Al Jazeera, The Japan Times, The Hindu, WMO). v2 against v1:
-three more stories, the RBI brief now carries the real outcome (a 50bps
-hike to 6.00%, the biggest since September 2022, on a 5-1 vote), the Brent
-line tracks the real midweek peak above $96 and the Friday ease to $92,
-and the Sweden brief is tagged Europe, not Africa.
+Press, AFP, Al Jazeera, The Japan Times, The Hindu, WMO). v3 against v2:
+same 54 verified stories, same 14 regions — the change is visual
+hierarchy, not density. The 47 per-brief ink glyphs are gone, the lead
+headline is larger with a bigger scene, the six medium cells are taller
+with larger headlines and bigger scenes, and the briefs read cleaner
+without the glyph column. Two copy trims only: the lead paragraph ends
+at the Friday Brent ease to $92, and the Rajya Sabha headline is
+shortened to one line. No facts added, removed or changed.
 
 The image is built as a hand-drawn HTML/CSS layout and rendered to PNG,
 so every headline stays crisp and legible — no AI-generated text. `main.ts`
